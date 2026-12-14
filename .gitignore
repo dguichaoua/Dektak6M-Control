@@ -1,0 +1,18 @@
+# Environnements & cache Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Données d'acquisition, projets et résultats locaux
+Data/*
+!Data/.gitkeep
+Projects/*
+!Projects/.gitkeep
+Results/*
+!Results/.gitkeep
+
+# Fichiers de configuration locale / logs
+config.json
+*.log
